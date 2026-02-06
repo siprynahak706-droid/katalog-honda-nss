@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Sales Honda NSS - Satria</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #f8f9fa; 
+            color: #333; 
+        }
+        
+        header { 
+            background: linear-gradient(135deg, #e31b23 0%, #b3141a 100%); 
+            color: white; 
+            padding: 25px 15px; 
+            text-align: center; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+        }
+
+        .container { 
+            padding: 20px; 
+            display: flex;         
+            flex-wrap: wrap;       
+            justify-content: center; 
+            gap: 20px;             
+        }
+
+        .card { 
+            background: white; 
+            border-radius: 15px; 
+            overflow: hidden; 
+            box-shadow: 0 6px 15px rgba(0,0,0,0.08); 
+            border: 1px solid #eee; 
+            width: 280px;           /* Lebar kartu sedikit dikecilkan agar muat banyak */
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card img { 
+            width: 100%; 
+            height: 220px;          /* Sedikit lebih tinggi agar lega */
+            object-fit: contain;    /* INI KUNCINYA: Gambar tampil utuh tanpa terpotong */
+            background-color: #fff; /* Latar putih agar serasi dengan background katalog */
+            padding: 10px;          /* Memberi ruang napas di pinggir gambar */
+            box-sizing: border-box;
+        }
+
+        .card-content { 
+            padding: 20px; 
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;          /* Memastikan konten mengisi sisa ruang */
+        }
+
+        .card-content h3 { margin: 0 0 10px; font-size: 1.2rem; }
+        
+        .price-tag { 
+            display: inline-block; 
+            background: #fff5f5; 
+            color: #e31b23; 
+            padding: 5px 12px; 
+            border-radius: 20px; 
+            font-weight: bold; 
+            margin-bottom: 15px; 
+            border: 1px solid #ffcccc; 
+            text-align: center;
+        }
+
+        .spec-list { 
+            list-style: none; 
+            padding: 0; 
+            margin: 0 0 20px; 
+            font-size: 0.85rem; 
+            color: #666; 
+            flex-grow: 1;          /* Menjaga tombol WA tetap di posisi bawah yang sama */
+        }
+
+        .btn-wa { 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            background: #25d366; 
+            color: white; 
+            padding: 12px; 
+            text-decoration: none; 
+            border-radius: 10px; 
+            font-weight: bold; 
+        }
+
+        footer { text-align: center; padding: 30px 15px; color: #aaa; font-size: 0.75rem; }
+        header { 
+            background: linear-gradient(135deg, #e31b23 0%, #b3141a 100%); 
+            color: white; 
+            padding: 20px 15px; 
+            text-align: center; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+        }
+
+        .logo-header {
+            width: 80px;          /* Sesuaikan ukuran sayapnya di sini */
+            height: auto;
+            margin-bottom: 10px;  /* Jarak antara logo dan tulisan NSS */
+            filter: brightness(0) invert(1); /* Trik CSS agar logo hitam jadi putih (opsional) */
+        }
+
+        header h1 { 
+            margin: 0; 
+            font-size: 1.4rem; 
+            text-transform: uppercase;
+        }
+        /* Efek agar kartu terangkat/timbul saat diarahkan kursor */
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease; /* Mengatur durasi gerakan */
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-10px); /* Kartu naik ke atas sebanyak 10 pixel */
+            box-shadow: 0 12px 25px rgba(0,0,0,0.2); /* Bayangan jadi lebih tebal agar kesan timbul terasa */
+        }
+
+        /* Efek tambahan pada gambar di dalam kartu */
+        .card:hover img {
+            transform: scale(1.05); /* Gambar motor sedikit membesar */
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>NUSANTARA SAKTI GROUP</h1>
+        <p>Solusi Motor Honda Anda - Bersama NSS</p>
+    </header>
+
+<div class="container">
+    
+    <div class="card">
+        <img src="beat/beat hitam.jpg" alt="Honda BeAT Hitam">
+        <div class="card-content">
+            <h3>Honda BeAT CBS</h3>
+            <div class="price-tag">DP Rp 1.000.000</div>
+            <div class="price-tag" style="background: #fff; border-color: #eee; color: #333;">
+                Angsuran Rp 1.200.000 x 29 Bln
+            </div>
+            <ul class="spec-list">
+                <li>Mesin eSP Irit & Bertenaga</li>
+                <li>Power Charger (Hanya tipe tertentu)</li>
+                <li>Lampu Depan LED</li>
+                <li>Rangka eSAF Bergaransi 5 Tahun</li>
+            </ul>
+            <a href="https://wa.me/628123456789?text=Halo+Satria+NSS,+saya+ingin+tanya+promo+BeAT+DP+1jt" class="btn-wa">
+                <span>Ambil Promo Sekarang</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="beat/beat merah.jpg" alt="Honda BeAT merah">
+        <div class="card-content">
+            <h3>Honda BeAT CBS</h3>
+            <div class="price-tag">DP Rp 1.000.000</div>
+            <div class="price-tag" style="background: #fff; border-color: #eee; color: #333;">
+                Angsuran Rp 1.200.000 x 29 Bln
+            </div>
+            <ul class="spec-list">
+                <li>Mesin eSP Irit & Bertenaga</li>
+                <li>Power Charger (Hanya tipe tertentu)</li>
+                <li>Lampu Depan LED</li>
+                <li>Rangka eSAF Bergaransi 5 Tahun</li>
+            </ul>
+            <a href="https://wa.me/628123456789?text=Halo+Satria+NSS,+saya+ingin+tanya+promo+BeAT+DP+1jt" class="btn-wa">
+                <span>Ambil Promo Sekarang</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="beat/beat street coksu.jpg" alt="Honda street coksu">
+        <div class="card-content">
+            <h3>Honda BeAT CBS</h3>
+            <div class="price-tag">DP Rp 1.000.000</div>
+            <div class="price-tag" style="background: #fff; border-color: #eee; color: #333;">
+                Angsuran Rp 1.200.000 x 29 Bln
+            </div>
+            <ul class="spec-list">
+                <li>Mesin eSP Irit & Bertenaga</li>
+                <li>Power Charger (Hanya tipe tertentu)</li>
+                <li>Lampu Depan LED</li>
+                <li>Rangka eSAF Bergaransi 5 Tahun</li>
+            </ul>
+            <a href="https://wa.me/628123456789?text=Halo+Satria+NSS,+saya+ingin+tanya+promo+BeAT+DP+1jt" class="btn-wa">
+                <span>Ambil Promo Sekarang</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="beat/beat putih.jpg" alt="Honda putih">
+        <div class="card-content">
+            <h3>Honda BeAT CBS</h3>
+            <div class="price-tag">DP Rp 1.000.000</div>
+            <div class="price-tag" style="background: #fff; border-color: #eee; color: #333;">
+                Angsuran Rp 1.200.000 x 29 Bln
+            </div>
+            <ul class="spec-list">
+                <li>Mesin eSP Irit & Bertenaga</li>
+                <li>Power Charger (Hanya tipe tertentu)</li>
+                <li>Lampu Depan LED</li>
+                <li>Rangka eSAF Bergaransi 5 Tahun</li>
+            </ul>
+            <a href="https://wa.me/628123456789?text=Halo+Satria+NSS,+saya+ingin+tanya+promo+BeAT+DP+1jt" class="btn-wa">
+                <span>Ambil Promo Sekarang</span>
+            </a>
+        </div>
+    </div>
+    
+    <div class="card">
+        <img src="beat/beat street hitam.jpg" alt="Honda BeAT Street htima">
+        <div class="card-content">
+            <h3>Honda BeAT Street</h3>
+            <div class="price-tag">DP Rp 1.000.000</div>
+            <div class="price-tag" style="background: #fff; border-color: #eee; color: #333;">
+                Angsuran Rp 1.200.000 x 29 Bln
+            </div>
+            <ul class="spec-list">
+                <li>Naked Handle Bar (Gaya Street)</li>
+                <li>Digital Panel Meter</li>
+                <li>Ban Tubeless 12 Inch</li>
+                <li>Tampilan Sporty & Agresif</li>
+            </ul>
+            <a href="https://wa.me/628123456789?text=Halo+Satria+NSS,+saya+ingin+tanya+promo+BeAT+Street" class="btn-wa">
+                <span>Ambil Promo Sekarang</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="scoopy/scoopy merah hitam.jpg" alt="Honda Scoopy Merah Hitam">
+        <div class="card-content">
+            <h3>Honda Scoopy Stylish</h3>
+            <div class="price-tag">DP Rp 1.000.000</div>
+            <div class="price-tag" style="background: #fff; border-color: #eee; color: #333;">
+                Angsuran Rp 1.400.000 / Bln
+            </div>
+            <ul class="spec-list">
+                <li>Desain Iconic Retro Modern</li>
+                <li>Smart Key System</li>
+                <li>Lampu Depan LED Projector</li>
+                <li>USB Charger di Console Box</li>
+            </ul>
+            <a href="https://wa.me/628123456789?text=Halo+Satria+NSS,+saya+ingin+tanya+promo+Scoopy+Stylish" class="btn-wa">
+                <span>Ambil Promo Sekarang</span>
+            </a>
+        </div>
+    </div>
+    
+    <div class="card">
+        <img src="scoopy/scoopy putih.jpg" alt="Honda Scoopy Putih">
+        <div class="card-content">
+            <h3>Honda Scoopy Prestige</h3>
+            <div class="price-tag">DP Rp 1.000.000</div>
+            <div class="price-tag" style="background: #fff; border-color: #eee; color: #333;">
+                Angsuran Rp 1.400.000 / Bln
+            </div>
+            <ul class="spec-list">
+                <li>Velg Warna Burnt Titanium</li>
+                <li>Panel Meter Digital Baru</li>
+                <li>Idling Stop System (ISS)</li>
+                <li>Mesin eSP Irit Bahan Bakar</li>
+            </ul>
+            <a href="https://wa.me/628123456789?text=Halo+Satria+NSS,+saya+ingin+tanya+promo+Scoopy+Prestige" class="btn-wa">
+                <span>Ambil Promo Sekarang</span>
+            </a>
+        </div>
+    </div>    
+
+    <div class="card">
+        <img src="scoopy/scoopy silver.jpg" alt="Honda Scoopy silver">
+        <div class="card-content">
+            <h3>Honda Scoopy Prestige</h3>
+            <div class="price-tag">DP Rp 1.000.000</div>
+            <div class="price-tag" style="background: #fff; border-color: #eee; color: #333;">
+                Angsuran Rp 1.400.000 / Bln
+            </div>
+            <ul class="spec-list">
+                <li>Velg Warna Burnt Titanium</li>
+                <li>Panel Meter Digital Baru</li>
+                <li>Idling Stop System (ISS)</li>
+                <li>Mesin eSP Irit Bahan Bakar</li>
+            </ul>
+            <a href="https://wa.me/628123456789?text=Halo+Satria+NSS,+saya+ingin+tanya+promo+Scoopy+Prestige" class="btn-wa">
+                <span>Ambil Promo Sekarang</span>
+            </a>
+        </div>
+    </div>    
+    
+</div>
+
+<footer>
+    &copy; 2026 Satria Anom <br>
+    Mitra Resmi Nusantara Sakti Group
+</footer>
+
+</body>
+</html>
